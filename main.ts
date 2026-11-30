@@ -6,7 +6,7 @@ const S=globalThis.__S;
 const I=process.env.MAKEFUN_INPUT_DIR??'/input',O=process.env.MAKEFUN_OUTPUT_DIR??'/output';
 S.init();
 const ids=readdirSync(I).sort();
-let pool=580000000;
+let pool=380000000;
 const NAMES=[];for(const f of'URFDLB')NAMES.push(f,f+'2',f+"'");
 ids.forEach((id,idx)=>{
 const st=S.fromFacelets(readFileSync(join(I,id,'cube.txt'),'utf8').trim());
